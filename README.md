@@ -1,6 +1,7 @@
 # Hi, I'm Mohammad Ali 👋
 
 💻 Linux & DevOps Enthusiast  
+🌐 Interested in Web Design & Development  
 🐧 Ubuntu User  
 🐍 Learning Python and Automation  
 
@@ -9,8 +10,11 @@
 - Python
 - Git & GitHub
 - Docker
+- HTML & CSS
+- Basic JavaScript
 
 ## Current Goals
 - Learning DevOps
 - Building real projects
 - Improving Linux skills
+- Creating modern websites
