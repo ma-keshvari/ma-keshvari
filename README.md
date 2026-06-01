@@ -10,7 +10,7 @@
 - Python
 - Git & GitHub
 - Docker
-- HTML & CSS
+- HTML & CSS & php
 - Basic JavaScript
 
 ## Current Goals
